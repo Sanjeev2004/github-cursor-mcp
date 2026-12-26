@@ -1,0 +1,6 @@
+{"query": "SQLite database locked fix store.py", "expected_substr": "PRAGMA journal_mode=WAL"}
+{"query": "What PR fixed issue 42?", "expected_substr": "sanjeev/shared-memory#pr-55"}
+{"query": "Who reviewed PR 55?", "expected_substr": "alex"}
+{"query": "auth.py token refresh race condition", "expected_substr": "mutex lock around token refresh"}
+{"query": "What issue affects rate_limiter.py?", "expected_substr": "Burst traffic bypasses sliding window"}
+{"query": "Why did CI fail on docker build?", "expected_substr": "Missing build-essential for native wheel"}

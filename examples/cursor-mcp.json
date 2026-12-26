@@ -1,0 +1,13 @@
+{
+  "_comment": "Cursor: Settings > MCP > Add new global MCP server. Replace YOUR_NAME with your Windows username. Uses its own standalone SQLite DB.",
+  "mcpServers": {
+    "github-cursor-memory": {
+      "command": "python",
+      "args": ["-m", "github_cursor_mcp", "serve-mcp"],
+      "cwd": "C:/Users/YOUR_NAME/MCP/github-cursor-mcp",
+      "env": {
+        "GITHUB_CURSOR_DB": "C:/Users/YOUR_NAME/.github-cursor-mcp/memory.db"
+      }
+    }
+  }
+}

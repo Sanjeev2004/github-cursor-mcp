@@ -1,0 +1,13 @@
+{
+  "_comment": "Claude Desktop: Settings > Developer > Edit Config. Merge this block so Claude can also query your standalone GitHub <-> Cursor engineering memory.",
+  "mcpServers": {
+    "github-cursor-memory": {
+      "command": "python",
+      "args": ["-m", "github_cursor_mcp", "serve-mcp"],
+      "cwd": "C:/Users/YOUR_NAME/MCP/github-cursor-mcp",
+      "env": {
+        "GITHUB_CURSOR_DB": "C:/Users/YOUR_NAME/.github-cursor-mcp/memory.db"
+      }
+    }
+  }
+}
